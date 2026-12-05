@@ -1,0 +1,9 @@
+Package: com.solidglass.liquidglassdock6
+Name: LiquidGlassDock6
+Version: 1.0.2
+Architecture: iphoneos-arm
+Description: Floating rounded Liquid Glass dock wrapping all 4 dock icons on iOS 6 without breaking native wallpaper settings.
+Maintainer: SolidGlass26
+Author: SolidGlass26
+Section: Tweaks
+Depends: mobilesubstrate
